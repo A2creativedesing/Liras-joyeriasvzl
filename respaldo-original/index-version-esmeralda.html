@@ -1,0 +1,657 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lira’s Joyería · Oro 18k en Caracas y La Guaira</title>
+<meta name="description" content="Lira’s Joyería: oro 18k, relojes y reparaciones. El Rosal, Caracas y La Guaira, Venezuela.">
+<meta name="theme-color" content="#052b20">
+<meta property="og:type" content="website"><meta property="og:locale" content="es_VE"><meta property="og:title" content="Lira’s Joyería · Oro 18k en Caracas y La Guaira"><meta property="og:description" content="Cadenas, zarcillos, anillos, pulseras y relojes. Reparación de prendas. El Rosal, Caracas y La Guaira."><meta property="og:image" content="img/hero.jpg">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/italiana.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/dmsans.woff" as="font" type="font/woff" crossorigin>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"JewelryStore","name":"Lira’s Joyería","description":"Oro 18k, relojes y reparaciones. El Rosal, Caracas y La Guaira, Venezuela.","areaServed":["Caracas","La Guaira"],"address":{"@type":"PostalAddress","addressLocality":"El Rosal, Caracas","addressCountry":"VE"},"sameAs":["https://www.instagram.com/liras_joyeria/"]}</script>
+<style>
+@font-face{font-family:'Italiana';src:url(fonts/italiana.woff) format('woff');font-weight:400;font-style:normal;font-display:swap}
+@font-face{font-family:'DM Sans';src:url(fonts/dmsans.woff) format('woff');font-weight:100 1000;font-style:normal;font-display:swap}
+
+:root{
+  --display:'Italiana','Didot','Bodoni 72',Georgia,serif;
+  --text:'DM Sans','Helvetica Neue',Arial,system-ui,sans-serif;
+  --gold:#caa85f;--gold-hi:#dcc183;--gold-deep:#6f5517;
+  --emerald:#052b20;--emerald-2:#083a2b;--emerald-3:#0d4b38;
+  --black:#060707;--black-2:#101312;--black-3:#1a1e1c;
+  --ivory:#e6e2d6;--ivory-2:#d8d3c4;--paper:#f2ecdc;--ink:#0e1c16;
+  --m:clamp(20px,3.2vw,48px);
+  --hh:76px;
+  --sp:clamp(92px,11vw,190px);
+  --ease:cubic-bezier(.22,1,.36,1);
+  --ease-in:cubic-bezier(.64,0,.78,0);
+  --spring:cubic-bezier(.34,1.4,.5,1);
+  --soft:cubic-bezier(.22,1,.36,1);
+}
+@supports (transition-timing-function:linear(0,1)){:root{
+--spring:linear(0, 0.0158, 0.0571, 0.1164, 0.1872, 0.2646, 0.3446, 0.4241, 0.5009, 0.5733, 0.6402, 0.7011, 0.7556, 0.8037, 0.8455, 0.8815, 0.9119, 0.9373, 0.9582, 0.9751, 0.9884, 0.9988, 1.0065, 1.0121, 1.016, 1.0184, 1.0196, 1.0199, 1.0196, 1.0187, 1.0175, 1.0161, 1.0146, 1.013, 1.0114, 1.0099, 1.0084, 1.0071, 1.0059, 1.0048, 1.0039, 1.003, 1.0023, 1.0017, 1);
+--soft:linear(0, 0.0202, 0.0703, 0.1379, 0.2142, 0.2935, 0.3716, 0.446, 0.5152, 0.5784, 0.6353, 0.6861, 0.7309, 0.7701, 0.8042, 0.8338, 0.8592, 0.8811, 0.8997, 0.9156, 0.9291, 0.9406, 0.9503, 0.9584, 0.9653, 0.971, 0.9759, 0.9799, 0.9833, 0.9861, 0.9885, 0.9905, 0.9921, 0.9935, 0.9946, 0.9955, 0.9963, 0.997, 0.9975, 0.9979, 0.9983, 0.9986, 0.9988, 0.999, 1);
+}}
+
+/* ───────── base ───────── */
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--hh) + var(--adm,0px) + 8px);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{margin:0;background:var(--black);color:var(--paper);font:400 18px/1.6 var(--text);font-optical-sizing:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;overflow-x:hidden;text-rendering:optimizeLegibility}
+body.lock{overflow:hidden}
+img{display:block;max-width:100%}
+a{color:inherit;text-decoration:none;-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;-webkit-tap-highlight-color:transparent}
+h1,h2,h3,p,ul{margin:0}
+ul{padding:0;list-style:none}
+em.gold{font-style:normal;color:inherit}
+::selection{background:var(--gold);color:#10150f}
+:focus-visible{outline:2px solid var(--gold-hi);outline-offset:3px}
+.t-ivory :focus-visible{outline-color:var(--emerald-3)}
+.skip{position:fixed;left:12px;top:-60px;z-index:200;background:var(--gold);color:#10150f;padding:12px 18px;font-weight:600;transition:top .2s}
+.skip:focus{top:calc(var(--adm,0px) + 12px)}
+.wrap{padding-inline:var(--m)}
+
+/* fondos por sección: terciopelo esmeralda, terciopelo negro, satén marfil */
+.t-emerald{--bg:var(--emerald);--fg:var(--paper);--fg2:rgba(242,236,220,.8);--ac:var(--gold);--raise:var(--emerald-2);--raise2:var(--emerald-3);--btn-bg:var(--gold);--btn-fg:#10150f;--btn-hi:var(--gold-hi)}
+.t-black{--bg:var(--black);--fg:var(--paper);--fg2:rgba(242,236,220,.78);--ac:var(--gold);--raise:var(--black-2);--raise2:var(--black-3);--btn-bg:var(--gold);--btn-fg:#10150f;--btn-hi:var(--gold-hi)}
+.t-ivory{--bg:var(--ivory);--fg:var(--ink);--fg2:rgba(14,28,22,.8);--ac:var(--gold-deep);--raise:var(--ivory-2);--raise2:#cbc5b3;--btn-bg:var(--emerald-2);--btn-fg:var(--paper);--btn-hi:var(--emerald-3)}
+.sec{background:var(--bg);color:var(--fg);padding-block:var(--sp);position:relative}
+
+/* ───────── tipografía ───────── */
+.h2,h2{font:400 clamp(46px,7.1vw,128px)/.96 var(--display);letter-spacing:-.012em;color:var(--fg)}
+.split h2,.rep h2,.visit h2{font-size:clamp(44px,5.5vw,100px)}
+.lead,.sh p,.split-l p,.rep-l p,.visit-l p,.feat-t p{font-size:clamp(18px,1.35vw,21px);line-height:1.6;color:var(--fg2);max-width:30em}
+h3{font:500 17px/1.3 var(--text);letter-spacing:.005em}
+
+/* ───────── botones ───────── */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:12px;min-height:54px;padding:0 26px;background:var(--btn-bg,var(--gold));color:var(--btn-fg,#10150f);font:600 15.5px/1 var(--text);letter-spacing:.01em;border:0;border-radius:0;cursor:pointer;white-space:nowrap;
+  transition:transform .55s var(--spring),background-color .3s,color .3s}
+.btn:hover{background:var(--btn-hi,var(--gold-hi))}
+.btn:active{transform:scale(.965);transition-duration:.08s,.3s,.3s}
+.btn.alt{background:var(--raise2,var(--raise));color:var(--fg)}
+.btn.alt:hover{background:var(--fg);color:var(--bg)}
+.btn.sm{min-height:44px;padding:0 20px;font-size:14.5px}
+.btn svg{width:18px;height:18px;fill:currentColor;flex:none}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+/* ───────── barra superior ───────── */
+.hd{position:fixed;left:0;right:0;top:var(--adm,0px);z-index:50;height:var(--hh);padding-inline:var(--m);display:flex;align-items:center;gap:28px;
+  transition:transform .5s var(--ease),background-color .4s,top .3s}
+.hd.on{background:var(--black)}
+.hd.hide{transform:translateY(-100%)}
+.wm-s{font:400 31px/1 var(--display);letter-spacing:.005em;color:var(--paper);flex:none;margin-right:auto}
+.wm-s span{color:var(--gold)}
+.hd nav{display:flex;gap:clamp(14px,1.55vw,26px);font:500 15px/1 var(--text);letter-spacing:.01em}
+.hd nav a{position:relative;padding:12px 0;color:rgba(242,236,220,.88);transition:color .25s;white-space:nowrap}
+.hd nav a:hover,.hd nav a.act{color:var(--gold)}
+.burger{display:none;width:48px;height:48px;border:0;background:transparent;position:relative;cursor:pointer;margin-right:-10px}
+.burger span{position:absolute;left:11px;right:11px;height:2px;background:var(--paper);transition:transform .5s var(--soft),top .5s var(--soft)}
+.burger span:first-child{top:19px}.burger span:last-child{top:27px}
+.burger.x span:first-child{top:23px;transform:rotate(45deg)}
+.burger.x span:last-child{top:23px;transform:rotate(-45deg)}
+.mnav{position:fixed;inset:0;z-index:45;background:var(--emerald);display:flex;flex-direction:column;justify-content:center;gap:6px;padding:calc(var(--hh) + 20px) var(--m) 40px;visibility:hidden;opacity:0;transition:opacity .35s var(--ease),visibility 0s .35s}
+.mnav.open{visibility:visible;opacity:1;transition:opacity .35s var(--ease)}
+.mnav a{font:400 clamp(34px,10vw,52px)/1.18 var(--display);color:var(--paper);transform:translateY(18px);opacity:0;transition:transform .6s var(--ease),opacity .5s,color .25s}
+.mnav.open a{transform:none;opacity:1;transition-delay:calc(var(--i)*40ms + 80ms)}
+.mnav a:hover,.mnav a.act{color:var(--gold)}
+.mnav .btn{align-self:flex-start;margin-top:26px;font:600 15.5px/1 var(--text);color:var(--btn-fg)}
+.mnav .btn:hover{color:var(--btn-fg)}
+#pg{position:fixed;top:0;left:0;right:0;height:3px;z-index:80;transform:scaleX(0);transform-origin:0 50%;background:var(--gold);pointer-events:none}
+
+/* ───────── portada ───────── */
+.hero{min-height:100svh;display:flex;flex-direction:column;padding:calc(var(--adm,0px) + var(--hh) + clamp(14px,3.2vh,40px)) var(--m) 0;overflow:clip}
+.hero{--h1:clamp(54px,9.25vw,178px)}
+.hero h1{font:400 var(--h1)/.93 var(--display);letter-spacing:-.018em;color:var(--paper)}
+.ln{display:inline-block;overflow:hidden;vertical-align:top;padding-bottom:.17em;margin-bottom:-.17em}
+.ln i{display:inline-block;font-style:normal;animation:line 1.25s var(--ease) both;animation-delay:calc(var(--n,0)*110ms + 120ms)}
+@keyframes line{from{transform:translateY(112%)}to{transform:none}}
+.hero-row{flex:1;display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;margin-top:clamp(18px,3.4vh,42px)}
+.hero-copy{grid-column:1/8;align-self:end;padding-bottom:clamp(28px,5.5vh,64px)}
+.hero-copy .lead{max-width:31em;animation:fade-up 1s .55s var(--ease) both}
+.hero .cta{margin-top:30px;animation:fade-up 1s .68s var(--ease) both}
+.facts{display:flex;flex-wrap:wrap;gap:8px 26px;margin-top:34px;font:500 15px/1.3 var(--text);color:rgba(242,236,220,.72);animation:fade-up 1s .8s var(--ease) both}
+.facts li{display:flex;align-items:center;gap:10px}
+.facts li::before{content:"";width:6px;height:6px;background:var(--gold);flex:none}
+@keyframes fade-up{from{opacity:0;transform:translateY(22px)}to{opacity:1;transform:none}}
+.hero-fig{grid-column:8/13;margin:calc(var(--h1)*-.9) calc(var(--m)*-1) 0 0;position:relative;overflow:hidden;min-height:320px;background:var(--emerald-2)}
+.hero-fig img{position:absolute;left:0;top:-6%;width:100%;height:112%;object-fit:cover;object-position:50% 54%;will-change:transform;animation:settle 1.9s var(--ease) both}
+@keyframes settle{from{transform:scale(1.14);opacity:0}to{transform:scale(1);opacity:1}}
+
+/* ───────── cabecera de sección ───────── */
+.sh{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:26px;align-items:end;margin-bottom:clamp(40px,5vw,84px)}
+.sh h2{grid-column:1/9}
+.sh-r{grid-column:9/13;display:grid;gap:22px;justify-items:start}
+.rbtn{display:flex;gap:8px}
+.rbtn button{width:54px;height:54px;border:0;background:var(--raise2,var(--raise));color:var(--fg);cursor:pointer;display:grid;place-items:center;transition:background-color .3s,color .3s,transform .5s var(--spring)}
+.rbtn button:hover{background:var(--gold);color:#10150f}
+.rbtn button:active{transform:scale(.92);transition-duration:.08s,.3s,.3s}
+.rbtn svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square}
+
+/* ───────── tarjetas de pieza ───────── */
+.card{position:relative;min-width:0}
+.ph{position:relative;display:block;width:100%;padding:0;border:0;background:var(--raise);overflow:hidden;cursor:zoom-in;aspect-ratio:9/16}
+.ph img{width:100%;height:100%;object-fit:cover;transition:opacity .7s,transform 1.2s var(--ease)}
+.js .ph img:not(.ok){opacity:0}
+.zoom{position:absolute;right:12px;bottom:12px;width:44px;height:44px;background:var(--gold);color:#10150f;display:grid;place-items:center;opacity:0;transform:scale(.8);transition:opacity .3s,transform .55s var(--spring)}
+.zoom svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:square}
+@media (hover:hover){.card:hover .ph img{transform:scale(1.045)}.card:hover .zoom,.ph:focus-visible .zoom{opacity:1;transform:none}}
+.cb{display:flex;justify-content:space-between;align-items:flex-start;gap:14px;padding:16px 2px 0}
+.nm{min-width:0}
+.nm h3{color:var(--fg);overflow-wrap:anywhere}
+.nm .pr{overflow-wrap:anywhere}
+.pr{display:block;margin-top:4px;font:600 17px/1.3 var(--text);color:var(--ac);font-variant-numeric:tabular-nums}
+.ask{flex:none;display:inline-flex;align-items:center;gap:8px;min-height:44px;margin-top:-10px;padding:0 2px 0 8px;font:600 14.5px/1 var(--text);color:var(--fg);transition:color .25s,gap .4s var(--ease)}
+.ask svg{width:15px;height:15px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:square;stroke-linejoin:miter}
+.ask:hover{color:var(--ac);gap:12px}
+
+/* ───────── cadenas: carril ───────── */
+.rail{display:flex;gap:clamp(14px,1.7vw,28px);overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x proximity;padding-inline:var(--m);scroll-padding-inline:var(--m);scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch}
+.rail::-webkit-scrollbar{display:none}
+.rail.drag{cursor:grabbing;scroll-snap-type:none}
+.rail img{-webkit-user-drag:none;user-select:none}
+.rail .card{flex:0 0 clamp(250px,25.5vw,400px);scroll-snap-align:start}
+.rail-ui{display:flex;align-items:center;gap:28px;margin-top:clamp(28px,3vw,44px)}
+.track{flex:1;height:4px;background:var(--raise2);position:relative;overflow:hidden}
+.track i{position:absolute;left:0;top:0;bottom:0;width:100%;background:var(--gold);transform-origin:0 50%;transform:translateX(0) scaleX(.2);will-change:transform}
+
+/* ───────── zarcillos: texto fijo + mosaico ───────── */
+.split{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
+.split-l{grid-column:1/6;position:sticky;top:calc(var(--hh) + var(--adm,0px) + 36px);display:grid;gap:26px;justify-items:start}
+.split-r{grid-column:7/13}
+.cols{column-count:2;column-gap:clamp(14px,1.8vw,28px)}
+.pulseras-cols{column-count:3}
+.cols .card{break-inside:avoid;margin-bottom:clamp(26px,3vw,46px)}
+
+/* ───────── anillos: tres paneles escalonados ───────── */
+.tri{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2.6vw,44px);align-items:start;padding-inline:var(--m)}
+.tri .card:nth-child(3n+2){margin-top:clamp(44px,9vw,160px)}
+.tri .card:nth-child(3n+3){margin-top:clamp(20px,4.5vw,80px)}
+
+/* ───────── billeteras ───────── */
+.feat{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:center}
+.feat-p{grid-column:1/6}
+.feat-p .grid1{display:grid;gap:28px;grid-template-columns:1fr}
+.feat-t{grid-column:7/13;display:grid;gap:28px;justify-items:start}
+
+/* ───────── relojes ───────── */
+.wg{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(14px,1.8vw,28px);padding-inline:var(--m);align-items:start}
+.dc{display:contents}
+.dial-tile{align-self:stretch;background:var(--emerald-2);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(10px,1.4vw,22px);padding:clamp(14px,2vw,32px) clamp(10px,1.6vw,26px);color:var(--paper);text-align:center}
+.dial{width:min(100%,300px);height:auto}
+.dial .hand{transform-origin:100px 100px}
+.dig{font:300 clamp(40px,4.2vw,66px)/1 var(--text);font-variant-numeric:tabular-nums;letter-spacing:-.01em}
+.dig small{font:500 15px/1 var(--text);letter-spacing:.04em;margin-left:8px;color:var(--gold)}
+.dcap{font:500 15px/1.3 var(--text);color:rgba(242,236,220,.78)}
+
+/* ───────── reparaciones ───────── */
+.rep{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;align-items:start}
+.rep-l{grid-column:1/6;position:sticky;top:calc(var(--hh) + var(--adm,0px) + 36px);display:grid;gap:26px;justify-items:start}
+.rep-r{grid-column:7/13;display:grid;gap:10px}
+.svc{background:var(--raise);padding:clamp(26px,3vw,46px);transition:background-color .4s var(--ease)}
+.svc:hover{background:var(--raise2)}
+.svc h3{font:400 clamp(30px,3.1vw,50px)/1.05 var(--display);color:var(--ac);letter-spacing:-.005em}
+.svc p{margin-top:12px;font-size:clamp(17px,1.25vw,19px);line-height:1.55;color:var(--fg2);max-width:26em}
+
+/* ───────── visítanos ───────── */
+.visit{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));column-gap:24px;row-gap:36px;align-items:end}
+.visit-l{grid-column:1/8;display:grid;gap:26px;justify-items:start}
+.box{grid-column:8/13;background:var(--emerald);color:var(--paper);padding:clamp(28px,3vw,48px);display:grid;gap:22px;justify-items:start}
+.box .bt{font:400 clamp(30px,2.6vw,42px)/1.05 var(--display);color:var(--gold)}
+.box .ba{font-size:18px;line-height:1.7;color:rgba(242,236,220,.88)}
+.pic{margin:clamp(48px,6vw,96px) 0 0;position:relative;overflow:hidden;aspect-ratio:21/9;background:var(--emerald-2)}
+.pic img{position:absolute;left:0;top:-8%;width:100%;height:116%;object-fit:cover;will-change:transform}
+
+/* ───────── cierre ───────── */
+.ft{background:var(--black);color:var(--paper);padding:clamp(70px,8vw,130px) var(--m) calc(40px + env(safe-area-inset-bottom,0px));overflow:hidden}
+.ft-wm{display:block;overflow:hidden;font:400 clamp(58px,17.4vw,340px)/1 var(--display);color:var(--gold);letter-spacing:-.02em;white-space:nowrap;padding-bottom:.14em;margin-bottom:-.06em}
+.ft-wm span{display:block;transition:transform 1.6s var(--ease)}
+.js .ft-wm:not(.in) span{transform:translateY(105%)}
+.ft-row{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:14px 40px;margin-top:clamp(28px,3vw,48px);font-size:15.5px;color:rgba(242,236,220,.78)}
+.ft-row nav{display:flex;flex-wrap:wrap;gap:6px 26px}
+.ft-row a{padding:10px 0;transition:color .25s}
+.ft-row a:hover{color:var(--gold)}
+
+/* ───────── botón flotante de WhatsApp ───────── */
+.float{position:fixed;right:max(18px,env(safe-area-inset-right,0px));bottom:calc(18px + env(safe-area-inset-bottom,0px));z-index:60;width:58px;height:58px;background:var(--gold);color:#10150f;display:grid;place-items:center;opacity:0;transform:translateY(24px) scale(.9);pointer-events:none;transition:opacity .35s,transform .6s var(--spring),background-color .3s}
+.float.show{opacity:1;transform:none;pointer-events:auto}
+.float:hover{background:var(--gold-hi)}
+.float:active{transform:scale(.94);transition-duration:.08s}
+.float svg{width:28px;height:28px;fill:currentColor}
+
+/* ───────── visor de fotos ───────── */
+.lb{position:fixed;inset:0;z-index:100;display:none;flex-direction:column;align-items:center;justify-content:center;gap:12px;padding:calc(18px + env(safe-area-inset-top,0px)) 16px calc(18px + env(safe-area-inset-bottom,0px));isolation:isolate}
+.lb::before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(4,6,5,.95);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.lb.open{display:flex}
+.lb.open::before{animation:lbin .38s var(--ease) both}
+.lb.open>*:not(.zw){animation:lbin .45s .1s var(--ease) both}
+.lb.out::before{animation:lbout .36s var(--ease) both}
+.lb.out>*:not(.zw){animation:lbout .18s both}
+@keyframes lbin{from{opacity:0}}
+@keyframes lbout{to{opacity:0}}
+.zw{position:relative;overflow:hidden;background:#000;touch-action:none;cursor:zoom-in;flex:none;will-change:transform}
+.zw.zd{cursor:grab}
+.zw img{display:block;width:100%;height:100%;object-fit:contain;user-select:none;-webkit-user-drag:none;will-change:transform}
+.zt{display:flex;gap:6px;align-items:center}
+.zt button{min-width:52px;height:46px;border:0;background:var(--black-3);color:var(--paper);font:600 15px var(--text);cursor:pointer;padding:0 14px;display:grid;place-items:center;transition:background-color .3s,color .3s}
+.zt button:hover{background:var(--gold);color:#10150f}
+.zt svg{width:21px;height:21px}
+.zh{font-size:14px;color:rgba(242,236,220,.62);text-align:center;max-width:30em}
+.lb h4{font:400 clamp(26px,3vw,36px)/1.1 var(--display);margin:0;text-align:center;color:var(--paper)}
+.lbn,.lbx{position:absolute;width:52px;height:52px;border:0;background:var(--black-3);color:var(--paper);cursor:pointer;display:grid;place-items:center;transition:background-color .3s,color .3s,transform .5s var(--spring)}
+.lbn:hover,.lbx:hover{background:var(--gold);color:#10150f}
+.lbn:active,.lbx:active{transform:scale(.92);transition-duration:.08s,.3s,.3s}
+.lbn svg,.lbx svg{width:22px;height:22px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:square}
+.lbn{top:50%;margin-top:-26px}.lbn.p{left:max(14px,2vw)}.lbn.n{right:max(14px,2vw)}
+.lbx{top:calc(14px + env(safe-area-inset-top,0px));right:max(14px,2vw)}
+
+/* ───────── aparición al desplazarse ───────── */
+.js .rv:not(.in){opacity:0;translate:0 30px}
+.rv.in{animation:rise .85s var(--d,0ms) var(--ease) both}
+@keyframes rise{from{opacity:0;translate:0 30px}to{opacity:1;translate:0 0}}
+
+/* ───────── panel de administración ───────── */
+.adb{position:fixed;top:0;left:0;right:0;z-index:90;display:flex;gap:8px;flex-wrap:wrap;align-items:center;padding:calc(8px + env(safe-area-inset-top,0px)) 14px 8px;background:#000;border-bottom:2px solid var(--gold);font:500 15px var(--text);color:var(--gold-hi)}
+.adb button,.dlg button,.ctl button{font:600 15px var(--text);padding:10px 14px;min-height:42px;background:var(--black-3);color:var(--paper);border:0;cursor:pointer;transition:background-color .25s,color .25s}
+.adb button:hover,.dlg button:hover,.ctl button:hover{background:var(--gold);color:#10150f}
+.pri{background:var(--emerald-3)!important;color:#fff!important}.pri:hover{background:var(--gold)!important;color:#10150f!important}.pri:disabled{opacity:.45;cursor:default}
+.dan{margin-right:auto;background:#4b1c14!important;color:#ffb4a4!important}
+.ctl{display:none;position:absolute;top:8px;left:8px;right:8px;gap:6px;z-index:3}.ctl button:first-child{margin-right:auto}
+body.isadm .ctl{display:flex}
+.addrow{padding-top:26px}
+.addp{display:none}body.isadm .addp{display:inline-flex}
+body.adm [contenteditable=true]{outline:2px dashed var(--gold);outline-offset:6px;cursor:text}
+.dlg{position:fixed;inset:0;z-index:120;background:rgba(0,0,0,.84);display:grid;place-items:center;padding:20px;overflow:auto}
+.dbox{width:min(440px,100%);background:var(--black-2);color:var(--paper);border-top:3px solid var(--gold);padding:28px;display:grid;gap:16px}
+.dbox h3{font:400 30px/1.1 var(--display);color:var(--gold)}
+.dbox label{display:grid;gap:6px;font-size:15.5px;color:rgba(242,236,220,.8)}
+.dbox input,.dbox select{font:400 17px var(--text);padding:12px;background:#000;color:var(--paper);border:1px solid rgba(202,168,95,.5);border-radius:0}
+.dact{display:flex;gap:10px;flex-wrap:wrap;justify-content:flex-end;margin-top:6px}
+
+/* ───────── pantallas medianas y móviles ───────── */
+@media(max-width:1260px){
+  .hd nav{display:none}.burger{display:block}
+}
+@media(max-width:1000px){
+  .sh h2{grid-column:1/-1}.sh-r{grid-column:1/-1}
+  .split-l,.rep-l{grid-column:1/-1;position:static}.split-r,.rep-r{grid-column:1/-1;margin-top:40px}
+  .feat-p,.feat-t{grid-column:1/-1}.feat-t{margin-top:40px}
+  .visit-l,.box{grid-column:1/-1}
+  .wg{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .dial-tile{aspect-ratio:auto;padding-block:30px}
+}
+@media(min-width:861px) and (max-width:1260px){
+  .hero .cta{gap:10px}
+  .hero .cta .btn{padding:0 18px;gap:10px;font-size:14.5px}
+  .facts{gap:8px 20px;font-size:14.5px}
+}
+@media(max-width:860px){
+  :root{--hh:68px}
+  .hero{min-height:auto}
+  .hero h1{font-size:clamp(54px,15.4vw,128px);line-height:.95}
+  .hero-row{display:block;margin-top:26px}
+  .hero-copy{padding-bottom:0}
+  .hero-fig{margin:36px calc(var(--m)*-1) 0;aspect-ratio:4/5;min-height:0}
+  .hero h1{font-size:clamp(54px,15.4vw,128px)}
+  .hd{gap:12px}.wm-s{font-size:28px}
+  .tri{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .tri .card:nth-child(3n+2){margin-top:44px}.tri .card:nth-child(3n+3){margin-top:0}
+  .cols,.pulseras-cols{column-count:2}
+  .pic{aspect-ratio:4/3}
+  .ask{font-size:0;gap:0;padding:0 0 0 6px}.ask svg{width:20px;height:20px}
+  .cb{padding-top:12px}
+  .rail .card{flex-basis:68vw}
+  .ft-row{flex-direction:column}
+}
+@media(max-width:520px){
+  .hd .btn.sm{display:none}
+  .adb{gap:6px;padding-inline:10px}
+  .adb button{font-size:13.5px;padding:0 11px;min-height:38px}
+  .adb span{font-size:12.5px;flex:1 1 120px;line-height:1.2}
+  .hero .cta .btn{flex:1 1 100%}
+  .lbn{top:auto;bottom:calc(18px + env(safe-area-inset-bottom,0px));margin:0}
+  .lbn.p{left:16px}.lbn.n{right:16px}
+}
+@media(prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation-duration:.01ms!important;animation-delay:0s!important;transition-duration:.01ms!important}
+  .js .rv:not(.in){opacity:1;translate:none}
+  .ln i,.hero-fig img{transform:none!important}
+  .js .ft-wm:not(.in) span{transform:none}
+}
+@media(prefers-reduced-transparency:reduce){.lb{backdrop-filter:none;-webkit-backdrop-filter:none;background:#050706}}
+</style></head><body>
+<a class="skip" href="#cadenas">Ir a la colección</a>
+<div id="pg" aria-hidden="true"></div>
+<header class="hd" id="hd"><a class="wm-s" href="#inicio" aria-label="Lira’s Jewelry, inicio">Lira’s <span>Jewelry</span></a>
+<nav aria-label="Principal"><a href="#cadenas">Cadenas</a><a href="#zarcillos">Zarcillos y argollas</a><a href="#anillos">Anillos</a><a href="#pulseras">Pulseras</a><a href="#billeteras">Billeteras</a><a href="#relojes">Relojes</a><a href="#reparacion">Reparaciones</a><a href="#visitanos">Visítanos</a></nav>
+<a class="btn sm" data-wa="Hola Lira’s Joyería, quiero información." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">WhatsApp</a>
+<button class="burger" id="bg" aria-label="Abrir menú" aria-expanded="false" aria-controls="mn"><span></span><span></span></button></header>
+<div class="mnav" id="mn" aria-hidden="true"></div>
+
+<main>
+<section class="hero sec t-emerald" id="inicio">
+<h1><span class="ln" style="--n:0"><i data-t="0">Oro de 18k,</i></span> <span class="ln" style="--n:1"><i data-t="1">hecho para</i></span> <span class="ln" style="--n:2"><i data-t="2">quedarse.</i></span></h1>
+<div class="hero-row">
+<div class="hero-copy">
+<p class="lead" data-t="3">Cadenas, zarcillos, anillos y pulseras en oro 18k. También vendemos relojes y reparamos tus prendas. Nuestra oficina está en El Rosal, Caracas, y también atendemos en La Guaira, Venezuela.</p>
+<div class="cta"><a class="btn" href="#cadenas">Ver la colección</a><a class="btn alt" data-wa="Hola Lira’s Joyería, quiero hacer un pedido." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20hacer%20un%20pedido." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Escribir por WhatsApp</a><a class="btn alt" data-ig href="https://www.instagram.com/liras_joyeria/" target="_blank" rel="noopener noreferrer">@liras_joyeria</a></div>
+<ul class="facts"><li data-t="100">Oro de 18k</li><li data-t="101">Relojes</li><li data-t="102">Reparaciones</li><li data-t="103">El Rosal, Caracas</li><li data-t="104">La Guaira</li></ul>
+</div>
+<figure class="hero-fig" id="hf"><img src="img/logo.jpg" alt="Logo Lira’s Jewelry en dorado sobre terciopelo verde" width="720" height="1280" fetchpriority="high"></figure>
+</div>
+</section>
+
+<section class="sec t-black" id="cadenas">
+<div class="wrap sh"><h2 data-t="4" class="rv">Cadenas y dijes</h2><div class="sh-r rv"><p data-t="5">Cada pieza tiene su largo y su peso. Arrastra para ver más o toca una foto para verla grande.</p></div></div>
+<div class="rail" id="l-cadenas" tabindex="0" role="region" aria-label="Cadenas y dijes"><article class="card"><button class="ph" data-i="0" style="aspect-ratio:720/1280" aria-label="Ver Cadena con dije de estrella en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-01.jpg" alt="Cadena con dije de estrella"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con dije de estrella</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con dije de estrella" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20dije%20de%20estrella">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="1" style="aspect-ratio:720/1280" aria-label="Ver Cadena con cruz de clavos en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-02.jpg" alt="Cadena con cruz de clavos"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con cruz de clavos</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con cruz de clavos" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20cruz%20de%20clavos">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="2" style="aspect-ratio:716/1280" aria-label="Ver Cadena con dijes de trébol en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-03.jpg" alt="Cadena con dijes de trébol"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con dijes de trébol</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con dijes de trébol" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20dijes%20de%20tr%C3%A9bol">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="3" style="aspect-ratio:720/1280" aria-label="Ver Cadena con cruz en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-04.jpg" alt="Cadena con cruz"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con cruz</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con cruz" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20cruz">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="4" style="aspect-ratio:720/1280" aria-label="Ver Cadena con dije de ave en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-05.jpg" alt="Cadena con dije de ave"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con dije de ave</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con dije de ave" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20dije%20de%20ave">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="5" style="aspect-ratio:720/1280" aria-label="Ver Cadena con dije circular en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-06.jpg" alt="Cadena con dije circular"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con dije circular</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con dije circular" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20dije%20circular">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="6" style="aspect-ratio:716/1280" aria-label="Ver Cadena con timón en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-07.jpg" alt="Cadena con timón"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con timón</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con timón" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20tim%C3%B3n">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="7" style="aspect-ratio:720/1280" aria-label="Ver Cadena con búho en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-08.jpg" alt="Cadena con búho"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con búho</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con búho" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20b%C3%BAho">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="8" style="aspect-ratio:720/1280" aria-label="Ver Cadena con elefante en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-09.jpg" alt="Cadena con elefante"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con elefante</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con elefante" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20elefante">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="9" style="aspect-ratio:720/1280" aria-label="Ver Cadena con estrella de David en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-10.jpg" alt="Cadena con estrella de David"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con estrella de David</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con estrella de David" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20estrella%20de%20David">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="10" style="aspect-ratio:720/1280" aria-label="Ver Cadena torzal con dije en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-11.jpg" alt="Cadena torzal con dije"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena torzal con dije</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena torzal con dije" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20torzal%20con%20dije">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="11" style="aspect-ratio:720/1280" aria-label="Ver Cadena de bolitas con dije en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-12.jpg" alt="Cadena de bolitas con dije"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena de bolitas con dije</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena de bolitas con dije" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20de%20bolitas%20con%20dije">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="12" style="aspect-ratio:716/1280" aria-label="Ver Cadena con dije lingote en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-13.jpg" alt="Cadena con dije lingote"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con dije lingote</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con dije lingote" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20dije%20lingote">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="13" style="aspect-ratio:720/1280" aria-label="Ver Cadena con cuerno italiano en grande"><img loading="lazy" decoding="async" src="img/t/cadenas-14.jpg" alt="Cadena con cuerno italiano"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Cadena con cuerno italiano</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Cadena con cuerno italiano" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Cadena%20con%20cuerno%20italiano">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div>
+<div class="wrap rail-ui"><div class="track" aria-hidden="true"><i id="rp"></i></div><div class="rbtn"><button aria-label="Anterior" data-r="-1"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button><button aria-label="Siguiente" data-r="1"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button></div></div>
+<div class="wrap addrow" data-addrow="cadenas"></div>
+</section>
+
+<section class="sec t-ivory" id="zarcillos">
+<div class="wrap split">
+<div class="split-l"><h2 data-t="6" class="rv">Zarcillos y argollas</h2><p data-t="7" class="rv">Argollas, topos y zarcillos con piedra, en oro 18k.</p><a class="btn rv" data-wa="Hola Lira’s Joyería, quiero información sobre los zarcillos." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20informaci%C3%B3n%20sobre%20los%20zarcillos." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Preguntar por zarcillos</a></div>
+<div class="split-r"><div class="cols" id="l-zarcillos"><article class="card"><button class="ph" data-i="14" style="aspect-ratio:720/1280" aria-label="Ver Argolla gruesa en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-01.jpg" alt="Argolla gruesa"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Argolla gruesa</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Argolla gruesa" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Argolla%20gruesa">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="15" style="aspect-ratio:720/1280" aria-label="Ver Argollas pequeñas en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-02.jpg" alt="Argollas pequeñas"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Argollas pequeñas</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Argollas pequeñas" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Argollas%20peque%C3%B1as">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="16" style="aspect-ratio:1080/1436" aria-label="Ver Argollas surtidas en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-03.jpg" alt="Argollas surtidas"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Argollas surtidas</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Argollas surtidas" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Argollas%20surtidas">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="17" style="aspect-ratio:1080/1422" aria-label="Ver Argollas con diseño en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-04.jpg" alt="Argollas con diseño"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Argollas con diseño</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Argollas con diseño" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Argollas%20con%20dise%C3%B1o">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="18" style="aspect-ratio:720/1280" aria-label="Ver Zarcillos de bola en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-05.jpg" alt="Zarcillos de bola"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Zarcillos de bola</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Zarcillos de bola" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Zarcillos%20de%20bola">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="19" style="aspect-ratio:720/1280" aria-label="Ver Zarcillos con piedra verde en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-06.jpg" alt="Zarcillos con piedra verde"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Zarcillos con piedra verde</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Zarcillos con piedra verde" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Zarcillos%20con%20piedra%20verde">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="20" style="aspect-ratio:720/1280" aria-label="Ver Zarcillos de flor en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-07.jpg" alt="Zarcillos de flor"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Zarcillos de flor</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Zarcillos de flor" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Zarcillos%20de%20flor">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="21" style="aspect-ratio:720/1280" aria-label="Ver Topos y zarcillos variados en grande"><img loading="lazy" decoding="async" src="img/t/zarcillos-08.jpg" alt="Topos y zarcillos variados"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Topos y zarcillos variados</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Topos y zarcillos variados" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Topos%20y%20zarcillos%20variados">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div><div class="addrow" data-addrow="zarcillos"></div></div>
+</div>
+</section>
+
+<section class="sec t-emerald" id="anillos">
+<div class="wrap sh"><h2 data-t="8" class="rv">Anillos</h2><div class="sh-r rv"><p data-t="9">Desde un aro fino hasta sellos con diseño.</p></div></div>
+<div class="tri" id="l-anillos"><article class="card"><button class="ph" data-i="22" style="aspect-ratio:720/1280" aria-label="Ver Anillos tipo reloj y griego en grande"><img loading="lazy" decoding="async" src="img/t/anillos-01.jpg" alt="Anillos tipo reloj y griego"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Anillos tipo reloj y griego</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Anillos tipo reloj y griego" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Anillos%20tipo%20reloj%20y%20griego">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="23" style="aspect-ratio:720/1280" aria-label="Ver Anillos y argollas de eslabón en grande"><img loading="lazy" decoding="async" src="img/t/anillos-02.jpg" alt="Anillos y argollas de eslabón"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Anillos y argollas de eslabón</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Anillos y argollas de eslabón" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Anillos%20y%20argollas%20de%20eslab%C3%B3n">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="24" style="aspect-ratio:716/1280" aria-label="Ver Anillo fino en grande"><img loading="lazy" decoding="async" src="img/t/anillos-03.jpg" alt="Anillo fino"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Anillo fino</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Anillo fino" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Anillo%20fino">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div>
+<div class="wrap addrow" data-addrow="anillos"></div>
+</section>
+
+<section class="sec t-black" id="pulseras">
+<div class="wrap sh"><h2 data-t="10" class="rv">Pulseras</h2><div class="sh-r rv"><p data-t="11">Eslabones, dijes y piezas ajustables.</p></div></div>
+<div class="wrap"><div class="cols pulseras-cols" id="l-pulseras"><article class="card"><button class="ph" data-i="25" style="aspect-ratio:1080/1416" aria-label="Ver Pulseras cubanas, 19 cm en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-01.jpg" alt="Pulseras cubanas, 19 cm"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulseras cubanas, 19 cm</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulseras cubanas, 19 cm" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulseras%20cubanas%2C%2019%20cm">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="26" style="aspect-ratio:1080/1434" aria-label="Ver Pulseras con dijes y brillos, 18 cm en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-02.jpg" alt="Pulseras con dijes y brillos, 18 cm"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulseras con dijes y brillos, 18 cm</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulseras con dijes y brillos, 18 cm" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulseras%20con%20dijes%20y%20brillos%2C%2018%20cm">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="27" style="aspect-ratio:720/1280" aria-label="Ver Pulsera cubana, 20 cm en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-03.jpg" alt="Pulsera cubana, 20 cm"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulsera cubana, 20 cm</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulsera cubana, 20 cm" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulsera%20cubana%2C%2020%20cm">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="28" style="aspect-ratio:768/1029" aria-label="Ver Pulsera ajustable tricolor en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-04.jpg" alt="Pulsera ajustable tricolor"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulsera ajustable tricolor</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulsera ajustable tricolor" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulsera%20ajustable%20tricolor">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="29" style="aspect-ratio:720/1280" aria-label="Ver Pulsera con dijes en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-05.jpg" alt="Pulsera con dijes"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulsera con dijes</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulsera con dijes" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulsera%20con%20dijes">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="30" style="aspect-ratio:716/1280" aria-label="Ver Pulsera con piezas en oro en grande"><img loading="lazy" decoding="async" src="img/t/pulseras-06.jpg" alt="Pulsera con piezas en oro"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Pulsera con piezas en oro</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Pulsera con piezas en oro" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Pulsera%20con%20piezas%20en%20oro">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div></div>
+<div class="wrap addrow" data-addrow="pulseras"></div>
+</section>
+
+<section class="sec t-ivory" id="billeteras">
+<div class="wrap feat">
+<div class="feat-p"><div class="grid1" id="l-billeteras"><article class="card"><button class="ph" data-i="31" style="aspect-ratio:1080/1920" aria-label="Ver Billeteras de cuero en grande"><img loading="lazy" decoding="async" src="img/t/billeteras-01.jpg" alt="Billeteras de cuero"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Billeteras de cuero</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Billeteras de cuero" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Billeteras%20de%20cuero">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div><div class="addrow" data-addrow="billeteras"></div></div>
+<div class="feat-t"><h2 data-t="12" class="rv">Billeteras de cuero</h2><p data-t="13" class="rv">Billeteras en colores vivos para completar tu look. Escríbenos para saber qué colores y modelos tenemos.</p><a class="btn rv" data-wa="Hola Lira’s Joyería, quiero información sobre las billeteras." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20informaci%C3%B3n%20sobre%20las%20billeteras." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Preguntar por billeteras</a></div>
+</div>
+</section>
+
+<section class="sec t-black" id="relojes">
+<div class="wrap sh"><h2 data-t="14" class="rv">Relojes para cada muñeca</h2><div class="sh-r rv"><p data-t="15">Estos son algunos de los relojes que tenemos. Escríbenos y te decimos cuáles están disponibles y cuánto cuestan.</p><a class="btn" data-wa="Hola Lira’s Joyería, quiero ver los relojes disponibles." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20ver%20los%20relojes%20disponibles." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Pedir fotos de relojes</a></div></div>
+<div class="wg">
+<div class="dial-tile rv" aria-label="Reloj con la hora actual de Caracas">
+<svg class="dial" id="dial" viewBox="0 0 200 200" role="img" aria-label="Reloj analógico con la hora de Caracas">
+<circle cx="100" cy="100" r="99" fill="#caa85f"/><circle cx="100" cy="100" r="95" fill="#0b0d0c"/><circle cx="100" cy="100" r="91" fill="#0d4b38"/>
+<g id="ticks"><line x1="100" y1="12" x2="100" y2="28" stroke="#caa85f" stroke-width="4" transform="rotate(0 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(6 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(12 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(18 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(24 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(30 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(36 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(42 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(48 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(54 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(60 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(66 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(72 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(78 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(84 100 100)"/><line x1="100" y1="12" x2="100" y2="28" stroke="#caa85f" stroke-width="4" transform="rotate(90 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(96 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(102 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(108 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(114 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(120 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(126 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(132 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(138 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(144 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(150 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(156 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(162 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(168 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(174 100 100)"/><line x1="100" y1="12" x2="100" y2="28" stroke="#caa85f" stroke-width="4" transform="rotate(180 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(186 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(192 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(198 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(204 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(210 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(216 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(222 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(228 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(234 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(240 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(246 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(252 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(258 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(264 100 100)"/><line x1="100" y1="12" x2="100" y2="28" stroke="#caa85f" stroke-width="4" transform="rotate(270 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(276 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(282 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(288 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(294 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(300 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(306 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(312 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(318 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(324 100 100)"/><line x1="100" y1="12" x2="100" y2="24" stroke="#caa85f" stroke-width="3" transform="rotate(330 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(336 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(342 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(348 100 100)"/><line x1="100" y1="12" x2="100" y2="16" stroke="#f2ecdc" stroke-opacity=".55" stroke-width=".9" transform="rotate(354 100 100)"/></g>
+<text x="100" y="64" text-anchor="middle" font-family="Italiana,Didot,serif" font-size="17" fill="#caa85f">Lira’s</text>
+<text x="100" y="142" text-anchor="middle" font-family="DM Sans,Arial,sans-serif" font-size="6.5" letter-spacing="1.8" fill="#f2ecdc" fill-opacity=".7">CARACAS</text>
+<g class="hand" id="hh" style="transform:rotate(305deg)"><line x1="100" y1="106" x2="100" y2="54" stroke="#caa85f" stroke-width="5" stroke-linecap="round"/></g>
+<g class="hand" id="mh" style="transform:rotate(60deg)"><line x1="100" y1="108" x2="100" y2="28" stroke="#caa85f" stroke-width="3.2" stroke-linecap="round"/></g>
+<g class="hand" id="sh2" style="transform:rotate(180deg)"><line x1="100" y1="122" x2="100" y2="22" stroke="#f2ecdc" stroke-width="1.2"/><circle cx="100" cy="122" r="3" fill="#f2ecdc"/></g>
+<circle cx="100" cy="100" r="5.5" fill="#caa85f"/><circle cx="100" cy="100" r="2" fill="#0d4b38"/>
+</svg>
+<div class="dig" id="dig" aria-live="off">10:10<small>a. m.</small></div>
+<div class="dcap">Hora en Caracas</div>
+</div>
+<div class="dc" id="l-relojes"><article class="card"><button class="ph" data-i="32" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa dorado rosa en grande"><img loading="lazy" decoding="async" src="img/t/relojes-01.jpg" alt="Reloj Ciloa dorado rosa"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa dorado rosa</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa dorado rosa" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20dorado%20rosa">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="33" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa esfera ilustrada en grande"><img loading="lazy" decoding="async" src="img/t/relojes-02.jpg" alt="Reloj Ciloa esfera ilustrada"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa esfera ilustrada</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa esfera ilustrada" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20esfera%20ilustrada">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="34" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa cronógrafo en grande"><img loading="lazy" decoding="async" src="img/t/relojes-03.jpg" alt="Reloj Ciloa cronógrafo"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa cronógrafo</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa cronógrafo" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20cron%C3%B3grafo">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="35" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa correa beige en grande"><img loading="lazy" decoding="async" src="img/t/relojes-04.jpg" alt="Reloj Ciloa correa beige"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa correa beige</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa correa beige" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20correa%20beige">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="36" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa cuadrado en grande"><img loading="lazy" decoding="async" src="img/t/relojes-05.jpg" alt="Reloj Ciloa cuadrado"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa cuadrado</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa cuadrado" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20cuadrado">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="37" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Ciloa plateado en grande"><img loading="lazy" decoding="async" src="img/t/relojes-06.jpg" alt="Reloj Ciloa plateado"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Ciloa plateado</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Ciloa plateado" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Ciloa%20plateado">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article><article class="card"><button class="ph" data-i="38" style="aspect-ratio:1080/1920" aria-label="Ver Reloj Invicta correa gris en grande"><img loading="lazy" decoding="async" src="img/t/relojes-07.jpg" alt="Reloj Invicta correa gris"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="cb"><div class="nm"><h3>Reloj Invicta correa gris</h3></div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por Reloj Invicta correa gris" href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20me%20interesa%3A%20Reloj%20Invicta%20correa%20gris">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div></article></div>
+</div>
+<div class="wrap addrow" data-addrow="relojes"></div>
+</section>
+
+<section class="sec t-emerald" id="reparacion">
+<div class="wrap rep">
+<div class="rep-l"><h2 data-t="16" class="rv">Reparación de prendas</h2><p data-t="17" class="rv">Mándanos una foto de la pieza y te decimos qué se puede hacer.</p><a class="btn rv" data-wa="Hola Lira’s Joyería, quiero consultar una reparación." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20consultar%20una%20reparaci%C3%B3n." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Consultar reparación</a></div>
+<div class="rep-r">
+<div class="svc rv"><h3 data-t="18">Soldaduras</h3><p data-t="19">Cadenas, pulseras y aros que se rompieron.</p></div>
+<div class="svc rv"><h3 data-t="20">Cierres y broches</h3><p data-t="21">Cambio y ajuste para que no se suelten.</p></div>
+<div class="svc rv"><h3 data-t="22">Ajuste de medida</h3><p data-t="23">Anillos y pulseras a tu talla.</p></div>
+<div class="svc rv"><h3 data-t="24">Pulido y limpieza</h3><p data-t="25">Devolvemos el brillo a tus piezas.</p></div>
+</div>
+</div>
+</section>
+
+<section class="sec t-ivory" id="visitanos">
+<div class="wrap">
+<div class="visit">
+<div class="visit-l"><h2 data-t="26" class="rv">Visítanos en Caracas y La Guaira</h2><p data-t="27" class="rv">Escríbenos para coordinar tu visita o recibir piezas por foto. Seguimos subiendo piezas nuevas en Instagram.</p></div>
+<div class="box t-emerald rv"><p class="bt" data-t="28">Lira’s Joyería</p><p class="ba" data-t="29">Oficina: El Rosal, Caracas, Venezuela<br>También atendemos en La Guaira<br>Instagram: @liras_joyeria</p><div class="cta"><a class="btn" data-wa="Hola Lira’s Joyería, quiero coordinar una visita." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20coordinar%20una%20visita." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>WhatsApp</a><a class="btn alt" data-ig href="https://www.instagram.com/liras_joyeria/" target="_blank" rel="noopener noreferrer">Instagram</a></div></div>
+</div>
+<figure class="pic rv" id="pic"><img src="img/hero.jpg" alt="Sobres de terciopelo verde con el logo de Lira’s Jewelry estampado en dorado" width="1080" height="638" loading="lazy" decoding="async"></figure>
+</div>
+</section>
+</main>
+
+<footer class="ft">
+<div class="ft-wm" id="fwm" aria-hidden="true"><span>Lira’s Jewelry</span></div>
+<div class="ft-row"><p>© <span id="yr">2026</span> Lira’s Joyería · El Rosal, Caracas · La Guaira, Venezuela</p><nav aria-label="Enlaces"><a data-ig href="https://www.instagram.com/liras_joyeria/" target="_blank" rel="noopener noreferrer">Instagram</a><a data-wa="Hola Lira’s Joyería, quiero información." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener">WhatsApp</a><a href="#inicio">Volver arriba</a></nav></div>
+</footer>
+
+<a class="float" id="fl" data-wa="Hola Lira’s Joyería, quiero información." href="https://wa.me/56933931621?text=Hola%20Lira%E2%80%99s%20Joyer%C3%ADa%2C%20quiero%20informaci%C3%B3n." target="_blank" rel="noopener" aria-label="Escribir por WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg></a>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto de la pieza">
+<button class="lbx" aria-label="Cerrar"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19"/></svg></button>
+<button class="lbn p" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M20 12H5M11 6l-6 6 6 6"/></svg></button>
+<div class="zw" id="zw"><img id="lbi" alt="" draggable="false"></div>
+<div class="zt"><button id="zo" aria-label="Alejar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M7.5 10.5h6"/></svg></button><button id="zr" aria-label="Tamaño original">100%</button><button id="zi" aria-label="Acercar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21M10.5 7.5v6M7.5 10.5h6"/></svg></button></div>
+<p class="zh">Toca la foto o usa la lupa para acercar. Arrastra para moverte.</p>
+<h4 id="lbt"></h4>
+<a class="btn" id="lbw" href="#" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15L2 22l5.2-1.4A10 10 0 1 0 12 2Zm5.8 14.2c-.2.7-1.4 1.3-1.9 1.3-.5.1-1.1.1-1.8-.1-.4-.1-1-.3-1.7-.6-3-1.3-4.9-4.3-5-4.5-.2-.2-1.2-1.6-1.2-3s.8-2.1 1-2.4c.3-.3.6-.3.8-.3h.6c.2 0 .4 0 .6.5l.9 2.2c.1.2.1.4 0 .6l-.4.6-.4.5c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1 2.2 1.4 2.5 1.5.3.2.5.1.7-.1l.9-1.1c.2-.3.4-.2.7-.1l2 1c.3.2.5.2.6.3.1.2.1.8-.2 1.6Z"/></svg>Consultar esta pieza</a>
+<button class="lbn n" aria-label="Siguiente"><svg viewBox="0 0 24 24"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
+</div>
+<noscript><style>.js .rv:not(.in){opacity:1;translate:none}</style></noscript>
+
+<script type="application/json" id="st0">{"cats":{"cadenas":[{"s":"img/cadenas-01.jpg","n":"Cadena con dije de estrella","p":""},{"s":"img/cadenas-02.jpg","n":"Cadena con cruz de clavos","p":""},{"s":"img/cadenas-03.jpg","n":"Cadena con dijes de trébol","p":""},{"s":"img/cadenas-04.jpg","n":"Cadena con cruz","p":""},{"s":"img/cadenas-05.jpg","n":"Cadena con dije de ave","p":""},{"s":"img/cadenas-06.jpg","n":"Cadena con dije circular","p":""},{"s":"img/cadenas-07.jpg","n":"Cadena con timón","p":""},{"s":"img/cadenas-08.jpg","n":"Cadena con búho","p":""},{"s":"img/cadenas-09.jpg","n":"Cadena con elefante","p":""},{"s":"img/cadenas-10.jpg","n":"Cadena con estrella de David","p":""},{"s":"img/cadenas-11.jpg","n":"Cadena torzal con dije","p":""},{"s":"img/cadenas-12.jpg","n":"Cadena de bolitas con dije","p":""},{"s":"img/cadenas-13.jpg","n":"Cadena con dije lingote","p":""},{"s":"img/cadenas-14.jpg","n":"Cadena con cuerno italiano","p":""}],"zarcillos":[{"s":"img/zarcillos-01.jpg","n":"Argolla gruesa","p":""},{"s":"img/zarcillos-02.jpg","n":"Argollas pequeñas","p":""},{"s":"img/zarcillos-03.jpg","n":"Argollas surtidas","p":""},{"s":"img/zarcillos-04.jpg","n":"Argollas con diseño","p":""},{"s":"img/zarcillos-05.jpg","n":"Zarcillos de bola","p":""},{"s":"img/zarcillos-06.jpg","n":"Zarcillos con piedra verde","p":""},{"s":"img/zarcillos-07.jpg","n":"Zarcillos de flor","p":""},{"s":"img/zarcillos-08.jpg","n":"Topos y zarcillos variados","p":""}],"anillos":[{"s":"img/anillos-01.jpg","n":"Anillos tipo reloj y griego","p":""},{"s":"img/anillos-02.jpg","n":"Anillos y argollas de eslabón","p":""},{"s":"img/anillos-03.jpg","n":"Anillo fino","p":""}],"pulseras":[{"s":"img/pulseras-01.jpg","n":"Pulseras cubanas, 19 cm","p":""},{"s":"img/pulseras-02.jpg","n":"Pulseras con dijes y brillos, 18 cm","p":""},{"s":"img/pulseras-03.jpg","n":"Pulsera cubana, 20 cm","p":""},{"s":"img/pulseras-04.jpg","n":"Pulsera ajustable tricolor","p":""},{"s":"img/pulseras-05.jpg","n":"Pulsera con dijes","p":""},{"s":"img/pulseras-06.jpg","n":"Pulsera con piezas en oro","p":""}],"billeteras":[{"s":"img/billeteras-01.jpg","n":"Billeteras de cuero","p":""}],"relojes":[{"s":"img/relojes-01.jpg","n":"Reloj Ciloa dorado rosa","p":""},{"s":"img/relojes-02.jpg","n":"Reloj Ciloa esfera ilustrada","p":""},{"s":"img/relojes-03.jpg","n":"Reloj Ciloa cronógrafo","p":""},{"s":"img/relojes-04.jpg","n":"Reloj Ciloa correa beige","p":""},{"s":"img/relojes-05.jpg","n":"Reloj Ciloa cuadrado","p":""},{"s":"img/relojes-06.jpg","n":"Reloj Ciloa plateado","p":""},{"s":"img/relojes-07.jpg","n":"Reloj Invicta correa gris","p":""}]},"t":{},"cfg":{"wa":"56933931621","ig":"https://www.instagram.com/liras_joyeria/"}}</script>
+<script type="application/json" id="dims">{"img/anillos-01.jpg":[720,1280],"img/anillos-02.jpg":[720,1280],"img/anillos-03.jpg":[716,1280],"img/billeteras-01.jpg":[1080,1920],"img/cadenas-01.jpg":[720,1280],"img/cadenas-02.jpg":[720,1280],"img/cadenas-03.jpg":[716,1280],"img/cadenas-04.jpg":[720,1280],"img/cadenas-05.jpg":[720,1280],"img/cadenas-06.jpg":[720,1280],"img/cadenas-07.jpg":[716,1280],"img/cadenas-08.jpg":[720,1280],"img/cadenas-09.jpg":[720,1280],"img/cadenas-10.jpg":[720,1280],"img/cadenas-11.jpg":[720,1280],"img/cadenas-12.jpg":[720,1280],"img/cadenas-13.jpg":[716,1280],"img/cadenas-14.jpg":[720,1280],"img/hero.jpg":[1080,638],"img/logo.jpg":[720,1280],"img/pulseras-01.jpg":[1080,1416],"img/pulseras-02.jpg":[1080,1434],"img/pulseras-03.jpg":[720,1280],"img/pulseras-04.jpg":[768,1029],"img/pulseras-05.jpg":[720,1280],"img/pulseras-06.jpg":[716,1280],"img/relojes-01.jpg":[1080,1920],"img/relojes-02.jpg":[1080,1920],"img/relojes-03.jpg":[1080,1920],"img/relojes-04.jpg":[1080,1920],"img/relojes-05.jpg":[1080,1920],"img/relojes-06.jpg":[1080,1920],"img/relojes-07.jpg":[1080,1920],"img/zarcillos-01.jpg":[720,1280],"img/zarcillos-02.jpg":[720,1280],"img/zarcillos-03.jpg":[1080,1436],"img/zarcillos-04.jpg":[1080,1422],"img/zarcillos-05.jpg":[720,1280],"img/zarcillos-06.jpg":[720,1280],"img/zarcillos-07.jpg":[720,1280],"img/zarcillos-08.jpg":[720,1280]}</script>
+<script type="module">function cardHTML(p,id,x){
+  const nom=(p.n||'').trim()||'Pieza',d=x.dim[p.s],ar=d?d[0]+'/'+d[1]:'9/16',n=x.esc(nom),msg='Hola Lira’s Joyería, me interesa: '+nom+(p.p?' ('+p.p+')':'');
+  return '<button class="ph" data-i="'+id+'" style="aspect-ratio:'+ar+'" aria-label="Ver '+n+' en grande"><img loading="lazy" decoding="async" src="'+x.thumb(p.s)+'" alt="'+n+'"><span class="zoom" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span></button>'
+  +'<div class="cb"><div class="nm"><h3>'+n+'</h3>'+(p.p?'<span class="pr">'+x.esc(p.p)+'</span>':'')+'</div><a class="ask" target="_blank" rel="noopener" aria-label="Preguntar por '+n+'" href="'+x.link(msg)+'">Consultar<svg viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></svg></a></div>'
+  +(x.can?'<div class="ctl" data-k="'+x.k+'" data-j="'+x.j+'"><button data-a="e">Editar</button><button data-a="l" aria-label="Mover antes">←</button><button data-a="r" aria-label="Mover después">→</button></div>':'');
+}
+
+/* ───────── Lira’s Joyería · página ───────── */
+const $=(s,r=document)=>r.querySelector(s),$$=(s,r=document)=>[...r.querySelectorAll(s)];
+let ST=JSON.parse($('#st0').textContent),CSRF='',CAN=false,dirt=false;
+const DIM=JSON.parse($('#dims').textContent);
+const LAB={cadenas:'Cadenas y dijes',zarcillos:'Zarcillos y argollas',anillos:'Anillos',pulseras:'Pulseras',billeteras:'Billeteras',relojes:'Relojes'};
+const esc=s=>String(s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]));
+const link=t=>`https://wa.me/${ST.cfg.wa}?text=${encodeURIComponent(t)}`;
+const thumb=s=>s.startsWith('img/')?'img/t/'+s.slice(4):s;
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const root=document.documentElement,css=n=>getComputedStyle(root).getPropertyValue(n).trim();
+root.classList.add('js');
+
+// datos publicados: se esperan un instante; si tardan, la página sale con los de fábrica y se actualiza después
+const live=fetch('/api/data',{cache:'no-store'}).then(r=>r.ok?r.json():null).catch(()=>null);
+const first=await Promise.race([live,new Promise(r=>setTimeout(()=>r(undefined),800))]);
+if(first&&first.cats)ST=first;
+
+// textos editables: cada uno lleva su número (data-t) y se guardan por ese número
+const TXT=$$('[data-t]');
+function applyText(){TXT.forEach(e=>{const v=ST.t[e.dataset.t];if(v!=null)e.innerHTML=v})}
+function applyCfg(){$$('[data-wa]').forEach(a=>a.href=link(a.dataset.wa));$$('[data-ig]').forEach(a=>a.href=ST.cfg.ig)}
+
+// aparición al entrar en pantalla
+const io='IntersectionObserver' in window?new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12,rootMargin:'0px 0px -6% 0px'}):null;
+function reveal(el,d){el.classList.add('rv');el.style.setProperty('--d',d+'ms');if(!io||CAN)el.classList.add('in');else io.observe(el)}
+
+// tarjetas
+const all=[],cards=[];
+function fx(c,p,j){
+  const im=c.querySelector('img'),ph=c.querySelector('.ph');
+  const ok=()=>{im.classList.add('ok');if(!DIM[p.s]&&im.naturalWidth)ph.style.aspectRatio=im.naturalWidth+'/'+im.naturalHeight};
+  im.addEventListener('error',()=>{if(!im.dataset.f){im.dataset.f=1;im.src=p.s}else ph.classList.add('bad')});
+  if(im.complete&&im.naturalWidth)ok();else im.addEventListener('load',ok);
+  reveal(c,(j%4)*70);
+}
+function render(){
+  all.length=0;cards.length=0;
+  for(const k in ST.cats){
+    const box=$('#l-'+k);if(!box)continue;box.innerHTML='';
+    ST.cats[k].forEach((p,j)=>{
+      const id=all.push(p)-1,c=document.createElement('article');c.className='card';
+      c.innerHTML=cardHTML(p,id,{dim:DIM,esc,thumb,link,can:CAN,k,j});
+      cards[id]=c;fx(c,p,j);box.appendChild(c);
+    });
+  }
+  railUI();
+}
+function paint(){applyText();applyCfg();render()}
+
+// cabecera de la página, menú móvil
+const hd=$('#hd'),bg=$('#bg'),mn=$('#mn'),pg=$('#pg'),fl=$('#fl'),ftr=$('.ft');
+mn.innerHTML=$$('.hd nav a').map((a,i)=>`<a href="${a.getAttribute('href')}" style="--i:${i}">${a.textContent}</a>`).join('')+`<a class="btn" data-wa="Hola Lira’s Joyería, quiero información." href="#" target="_blank" rel="noopener" style="--i:8">Escribir por WhatsApp</a>`;
+const mset=o=>{mn.classList.toggle('open',o);mn.setAttribute('aria-hidden',!o);bg.classList.toggle('x',o);bg.setAttribute('aria-expanded',o);bg.setAttribute('aria-label',o?'Cerrar menú':'Abrir menú');document.body.classList.toggle('lock',o);if(o)hd.classList.remove('hide')};
+bg.onclick=()=>mset(!mn.classList.contains('open'));
+mn.addEventListener('click',e=>{if(e.target.closest('a'))mset(false)});
+addEventListener('keydown',e=>{if(e.key=='Escape'&&mn.classList.contains('open'))mset(false)});
+const navl=$$('.hd nav a'),mnl=()=>$$('#mn a:not(.btn)');
+const spy=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const h='#'+e.target.id;navl.forEach(a=>a.classList.toggle('act',a.getAttribute('href')==h));mnl().forEach(a=>a.classList.toggle('act',a.getAttribute('href')==h))}}),{rootMargin:'-45% 0px -50% 0px'});
+$$('section[id]').forEach(s=>spy.observe(s));
+
+// carril de cadenas
+const rail=$('#l-cadenas'),rp=$('#rp');
+function railUI(){
+  if(!rail||!rp)return;const max=rail.scrollWidth-rail.clientWidth;
+  const frac=rail.scrollWidth?Math.min(1,rail.clientWidth/rail.scrollWidth):1,pos=max>0?rail.scrollLeft/max:0;
+  rp.style.transform=`translateX(${pos*(1-frac)*100}%) scaleX(${frac})`;
+}
+rail.addEventListener('scroll',railUI,{passive:true});addEventListener('resize',railUI);
+$$('[data-r]').forEach(b=>b.onclick=()=>rail.scrollBy({left:+b.dataset.r*rail.clientWidth*.78,behavior:'smooth'}));
+rail.addEventListener('keydown',e=>{if(e.key=='ArrowRight'||e.key=='ArrowLeft'){e.preventDefault();rail.scrollBy({left:(e.key=='ArrowRight'?1:-1)*rail.clientWidth*.5,behavior:'smooth'})}});
+// arrastrar con el ratón, con inercia al soltar
+let dn=false,sx=0,sl=0,lx=0,lt=0,vx=0,raf=0;window._moved=false;
+rail.addEventListener('pointerdown',e=>{if(e.pointerType!=='mouse'||e.button)return;cancelAnimationFrame(raf);dn=true;sx=lx=e.clientX;sl=rail.scrollLeft;lt=performance.now();vx=0;window._moved=false});
+addEventListener('pointermove',e=>{if(!dn)return;const d=e.clientX-sx;if(!window._moved&&Math.abs(d)<5)return;window._moved=true;rail.classList.add('drag');rail.scrollLeft=sl-d;const t=performance.now(),dt=t-lt||1;vx=.75*vx+.25*((lx-e.clientX)/dt);lx=e.clientX;lt=t});
+addEventListener('pointerup',()=>{if(!dn)return;dn=false;let v=vx*16;
+  if(window._moved&&!still&&Math.abs(v)>2){const step=()=>{rail.scrollLeft+=v;v*=.95;if(Math.abs(v)>.3)raf=requestAnimationFrame(step);else rail.classList.remove('drag')};raf=requestAnimationFrame(step)}else rail.classList.remove('drag');
+  setTimeout(()=>window._moved=false,0)});
+
+// desplazamiento: barra de progreso, cabecera que se esconde, profundidad en las fotos
+const heroImg=$('#hf img'),pic=$('#pic'),picImg=$('#pic img');let lastY=scrollY,busy=false;
+function onScroll(){
+  const y=scrollY,d=y-lastY,m=root.scrollHeight-root.clientHeight;
+  hd.classList.toggle('on',y>40);
+  if(!mn.classList.contains('open')&&!document.body.classList.contains('lock')){if(y>260&&d>6)hd.classList.add('hide');else if(d<-6||y<=260)hd.classList.remove('hide')}
+  lastY=y;
+  pg.style.transform='scaleX('+(m>0?y/m:0)+')';
+  fl.classList.toggle('show',y>innerHeight*.75&&(!ftr||ftr.getBoundingClientRect().top>innerHeight*.5));
+  if(still)return;
+  if(heroImg&&y<innerHeight*1.2)heroImg.style.translate='0 '+Math.min(y*.08,heroImg.parentNode.clientHeight*.055)+'px';
+  if(picImg){const r=pic.getBoundingClientRect();if(r.bottom>0&&r.top<innerHeight){const p=(innerHeight-r.top)/(innerHeight+r.height),ex=r.height*.07;picImg.style.translate='0 '+((p-.5)*2*ex).toFixed(1)+'px'}}
+}
+addEventListener('scroll',()=>{if(busy)return;busy=true;requestAnimationFrame(()=>{busy=false;onScroll()})},{passive:true});
+
+// visor de fotos: la foto crece desde su miniatura y vuelve a ella al cerrar
+const lb=$('#lb'),zw=$('#zw'),li=$('#lbi');let cur=0,opener=null,closing=false,hid=null;
+const hideThumb=el=>{if(hid&&hid!==el)hid.style.visibility='';hid=el||null;if(el)el.style.visibility='hidden'};
+function fit(r){const maxH=Math.min(innerHeight*(innerWidth<520?.6:.64),820),maxW=Math.min(innerWidth*.92,880);let h=maxH,w=h*r;if(w>maxW){w=maxW;h=w/r}zw.style.width=w+'px';zw.style.height=h+'px'}
+function show(i){
+  zreset();cur=(i+all.length)%all.length;const p=all[cur],d=DIM[p.s];
+  fit(d?d[0]/d[1]:9/16);li.alt=p.n;li.src=thumb(p.s);
+  const big=new Image();big.onload=()=>{if(all[cur]===p){li.src=p.s;if(!d)fit(big.naturalWidth/big.naturalHeight);zapply()}};big.src=p.s;
+  [1,-1].forEach(k=>{const q=all[(cur+k+all.length)%all.length];if(q)new Image().src=q.s});
+  $('#lbt').textContent=p.n+(p.p?' · '+p.p:'');
+  $('#lbw').href=link('Hola Lira’s Joyería, me interesa: '+p.n+(p.p?' ('+p.p+')':''));
+  hideThumb(cards[cur]&&cards[cur].querySelector('img'));
+}
+function flip(o,opening){
+  if(still||!o||!o.isConnected)return Promise.resolve();
+  const a=o.getBoundingClientRect(),z=zw.getBoundingClientRect();
+  if(!a.width||a.bottom<0||a.top>innerHeight)return Promise.resolve();
+  const s=a.width/z.width,dx=a.left+a.width/2-(z.left+z.width/2),dy=a.top+a.height/2-(z.top+z.height/2),from=`translate(${dx}px,${dy}px) scale(${s})`;
+  const an=zw.animate(opening?[{transform:from},{transform:'none'}]:[{transform:'none'},{transform:from}],{duration:opening?560:380,easing:opening?(css('--spring')||'cubic-bezier(.34,1.4,.5,1)'):'cubic-bezier(.5,0,.2,1)',fill:'both'});
+  return an.finished.catch(()=>{}).then(()=>an.cancel());
+}
+function openLB(b){
+  if(!all.length)return;opener=b;closing=false;lb.classList.remove('out');
+  const o=b.querySelector('img');show(+b.dataset.i);
+  lb.classList.add('open');document.body.classList.add('lock');
+  flip(o,true);$('.lbx',lb).focus({preventScroll:true});
+}
+async function closeLB(){
+  if(!lb.classList.contains('open')||closing)return;closing=true;
+  const o=cards[cur]&&cards[cur].querySelector('img');
+  zreset();lb.classList.add('out');
+  await flip(o,false);
+  lb.classList.remove('open','out');if(!mn.classList.contains('open'))document.body.classList.remove('lock');
+  hideThumb(null);closing=false;const t=cards[cur]&&cards[cur].querySelector('.ph');(t||opener)&&(t||opener).focus({preventScroll:true});
+}
+document.addEventListener('click',e=>{const b=e.target.closest('.ph');if(b&&!window._moved)openLB(b)});
+$('.lbx',lb).onclick=closeLB;$('.lbn.p',lb).onclick=()=>show(cur-1);$('.lbn.n',lb).onclick=()=>show(cur+1);
+lb.addEventListener('click',e=>{if(e.target===lb)closeLB()});
+addEventListener('keydown',e=>{if(!lb.classList.contains('open'))return;if(e.key=='Escape')closeLB();if(e.key=='+'||e.key=='=')zc(1.4);if(e.key=='-')zc(1/1.4);if(e.key=='0')zreset();if(e.key=='ArrowLeft')show(cur-1);if(e.key=='ArrowRight')show(cur+1)});
+addEventListener('resize',()=>{if(lb.classList.contains('open')){const p=all[cur],d=DIM[p.s];fit(d?d[0]/d[1]:(li.naturalWidth?li.naturalWidth/li.naturalHeight:9/16));zapply()}});
+let tx=0;lb.addEventListener('touchstart',e=>tx=e.touches[0].clientX,{passive:true});
+lb.addEventListener('touchend',e=>{const d=e.changedTouches[0].clientX-tx;if(Math.abs(d)>50&&Z.s==1&&Date.now()-lp>400)show(cur+(d<0?1:-1))});
+// lupa
+const Z={s:1,x:0,y:0},P=new Map();let d0=0,s0=1,mv=0,multi=false,lp=0;
+function zapply(){const cw=zw.clientWidth,ch=zw.clientHeight,nw=li.naturalWidth||cw,nh=li.naturalHeight||ch,nr=Math.min(cw/nw,ch/nh),w=nw*nr,h=nh*nr,mx=Math.max(0,(w*Z.s-cw)/2),my=Math.max(0,(h*Z.s-ch)/2);Z.x=Math.min(mx,Math.max(-mx,Z.x));Z.y=Math.min(my,Math.max(-my,Z.y));li.style.transform=`translate(${Z.x}px,${Z.y}px) scale(${Z.s})`;zw.classList.toggle('zd',Z.s>1);$('#zr').textContent=Math.round(Z.s*100)+'%'}
+function zat(s2,cx,cy){s2=Math.min(4,Math.max(1,s2));const r=zw.getBoundingClientRect(),px=cx-(r.left+r.width/2),py=cy-(r.top+r.height/2),k=s2/Z.s;Z.x=px-(px-Z.x)*k;Z.y=py-(py-Z.y)*k;Z.s=s2;if(s2==1){Z.x=0;Z.y=0}zapply()}
+function zreset(){Z.s=1;Z.x=Z.y=0;zapply()}
+function zc(f){const r=zw.getBoundingClientRect();zat(Z.s*f,r.left+r.width/2,r.top+r.height/2)}
+$('#zi').onclick=()=>zc(1.5);$('#zo').onclick=()=>zc(1/1.5);$('#zr').onclick=zreset;
+zw.addEventListener('wheel',e=>{e.preventDefault();zat(Z.s*(e.deltaY<0?1.2:1/1.2),e.clientX,e.clientY)},{passive:false});
+zw.addEventListener('pointerdown',e=>{zw.setPointerCapture(e.pointerId);P.set(e.pointerId,{x:e.clientX,y:e.clientY});if(P.size==1)mv=0;if(P.size==2){multi=true;const[a,b]=[...P.values()];d0=Math.hypot(a.x-b.x,a.y-b.y)||1;s0=Z.s}});
+zw.addEventListener('pointermove',e=>{const p=P.get(e.pointerId);if(!p)return;const dx=e.clientX-p.x,dy=e.clientY-p.y;p.x=e.clientX;p.y=e.clientY;mv+=Math.abs(dx)+Math.abs(dy);if(P.size==2){lp=Date.now();const[a,b]=[...P.values()];zat(s0*Math.hypot(a.x-b.x,a.y-b.y)/d0,(a.x+b.x)/2,(a.y+b.y)/2)}else if(Z.s>1){Z.x+=dx;Z.y+=dy;zapply()}});
+const pend=e=>{P.delete(e.pointerId);if(P.size==0){const tap=!multi&&mv<8&&e.type=='pointerup';multi=false;if(tap){Z.s>1?zreset():zat(2.5,e.clientX,e.clientY)}}};
+zw.addEventListener('pointerup',pend);zw.addEventListener('pointercancel',pend);
+
+// reloj con la hora de Caracas (UTC−4 todo el año)
+const dh=$('#hh'),dm=$('#mh'),ds=$('#sh2'),dg=$('#dig'),dial=$('#dial');let dvis=true,lastMin=-1;
+if('IntersectionObserver' in window)new IntersectionObserver(es=>dvis=es[0].isIntersecting).observe(dial);
+function tick(){
+  if(dvis){
+    const d=new Date(Date.now()-4*3600e3),h=d.getUTCHours(),m=d.getUTCMinutes(),s=d.getUTCSeconds()+(still?0:d.getUTCMilliseconds()/1000),mm=m+s/60,hh=h%12+mm/60;
+    dh.style.transform=`rotate(${hh*30}deg)`;dm.style.transform=`rotate(${mm*6}deg)`;ds.style.transform=`rotate(${s*6}deg)`;
+    if(m!==lastMin){lastMin=m;dg.innerHTML=`${h%12||12}:${String(m).padStart(2,'0')}<small>${h<12?'a. m.':'p. m.'}</small>`}
+  }
+  still?setTimeout(tick,1000):requestAnimationFrame(tick);
+}
+tick();
+
+// aparición de bloques fijos y cierre
+$$('.rv').forEach(e=>{const i=[...e.parentNode.children].indexOf(e);reveal(e,(i%4)*90)});
+if(io)io.observe($('#fwm'));else $('#fwm').classList.add('in');
+$('#yr').textContent=new Date().getFullYear();
+
+paint();onScroll();
+if(first===undefined)live.then(j=>{if(j&&j.cats&&!CAN){ST=j;paint()}});
+
+// ===== PANEL DE ADMINISTRACIÓN (solo quien puede editar esta página) =====
+function shrink(f){return new Promise((ok,no)=>{const u=URL.createObjectURL(f),im=new Image();im.onload=()=>{const r=Math.min(1,1080/im.width,1920/im.height),c=document.createElement('canvas');c.width=Math.round(im.width*r);c.height=Math.round(im.height*r);c.getContext('2d').drawImage(im,0,0,c.width,c.height);URL.revokeObjectURL(u);(function tr(q){c.toBlob(b=>{if(!b)return no();if(b.size>1.3e6&&q>.5)tr(q-.12);else ok(b)},'image/jpeg',q)})(.82)};im.onerror=()=>no();im.src=u})}
+async function up(b){const f=new FormData();f.append('f',b,'p.jpg');const r=await fetch('/api/upload',{method:'POST',headers:{'X-CSRF':CSRF},body:f}),j=await r.json();if(!r.ok)throw new Error(j.error||'error');return j.url}
+function dlg(h){const d=document.createElement('div');d.className='dlg';d.innerHTML='<div class="dbox">'+h+'</div>';document.body.appendChild(d);return d}
+async function initAdmin(){
+  CAN=true;render();document.body.classList.add('isadm');
+  const bar=document.createElement('div');bar.className='adb';bar.innerHTML='<button id="a1">✎ Editar página</button><button id="a2">Contacto</button><button id="a3" class="pri" disabled>Publicar cambios</button><button id="a5">Salir</button><span id="a4">Modo administradora</span>';document.body.appendChild(bar);
+  const sv=()=>root.style.setProperty('--adm',bar.offsetHeight+'px');sv();new ResizeObserver(sv).observe(bar);
+  const a1=$('#a1',bar),a3=$('#a3',bar),a4=$('#a4',bar),say=m=>a4.textContent=m;
+  const dirty=()=>{dirt=true;a3.disabled=false;say('Cambios sin publicar')};
+  a1.onclick=()=>{const on=!document.body.classList.contains('adm');document.body.classList.toggle('adm',on);TXT.forEach(e=>e.contentEditable=on);a1.textContent=on?'✓ Salir de edición':'✎ Editar página';say(on?'Toca cualquier texto para editarlo':'Modo administradora')};
+  TXT.forEach(e=>{e.addEventListener('input',()=>{ST.t[e.dataset.t]=e.innerHTML;dirty()});e.addEventListener('paste',v=>{v.preventDefault();document.execCommand('insertText',false,(v.clipboardData||window.clipboardData).getData('text'))})});
+  // botones "agregar fotos" por categoría
+  const fi=document.createElement('input');fi.type='file';fi.accept='image/*';fi.multiple=true;fi.hidden=true;document.body.appendChild(fi);let fc='';
+  for(const k in LAB){const row=$(`[data-addrow="${k}"]`),b=document.createElement('button');b.className='btn addp';b.textContent='+ Agregar fotos a '+LAB[k];b.onclick=()=>{fc=k;fi.value='';fi.click()};row&&row.appendChild(b)}
+  fi.onchange=async()=>{say('Procesando fotos…');let n=0;for(const f of fi.files){try{ST.cats[fc].push({s:await up(await shrink(f)),n:'Nueva pieza',p:''});n++}catch(e){say('Error: '+(e.message||'no se pudo subir'))}}if(n){render();dirty();say(n+' foto(s) agregadas. Toca Editar para ponerles nombre y precio.')}else say('No se pudo leer la foto')};
+  // editar / mover piezas
+  document.addEventListener('click',e=>{const b=e.target.closest('.ctl button');if(!b)return;const c=b.parentNode,k=c.dataset.k,j=+c.dataset.j,L=ST.cats[k];
+    if(b.dataset.a=='l'&&j>0){[L[j-1],L[j]]=[L[j],L[j-1]];render();dirty()}
+    if(b.dataset.a=='r'&&j<L.length-1){[L[j+1],L[j]]=[L[j],L[j+1]];render();dirty()}
+    if(b.dataset.a=='e'){const p=L[j];let nf=null,sure=false;const d=dlg(`<h3>Editar pieza</h3><label>Nombre<input id="en" value="${esc(p.n)}"></label><label>Precio<input id="ep" value="${esc(p.p||'')}" placeholder="Ej: $120"></label><label>Categoría<select id="ec">${Object.keys(LAB).map(x=>`<option value="${x}"${x==k?' selected':''}>${LAB[x]}</option>`).join('')}</select></label><label>Cambiar foto<input id="ef" type="file" accept="image/*"></label><div class="dact"><button id="ed" class="dan">Eliminar</button><button id="ex">Cancelar</button><button id="eg" class="pri">Guardar</button></div>`);
+      $('#ef',d).onchange=async v=>{if(v.target.files[0])try{nf=await shrink(v.target.files[0])}catch(x){}};
+      $('#ex',d).onclick=()=>d.remove();
+      $('#ed',d).onclick=v=>{if(!sure){sure=true;v.target.textContent='¿Seguro? Toca de nuevo';return}L.splice(j,1);render();dirty();d.remove()};
+      $('#eg',d).onclick=async()=>{if(nf){try{p.s=await up(nf)}catch(x){say('No se pudo subir la foto');return}}p.n=$('#en',d).value.trim()||'Pieza';p.p=$('#ep',d).value.trim();const nk=$('#ec',d).value;if(nk!=k){L.splice(j,1);ST.cats[nk].push(p)}render();dirty();d.remove()}}});
+  // contacto
+  $('#a2',bar).onclick=()=>{const d=dlg(`<h3>Contacto</h3><label>WhatsApp (código de país y número, sin + ni espacios)<input id="cw" value="${esc(ST.cfg.wa)}" inputmode="numeric"></label><label>Enlace de Instagram<input id="ci" value="${esc(ST.cfg.ig)}"></label><div class="dact"><button id="cx">Cancelar</button><button id="cg" class="pri">Guardar</button></div>`);$('#cx',d).onclick=()=>d.remove();$('#cg',d).onclick=()=>{ST.cfg.wa=$('#cw',d).value.replace(/\D/g,'')||ST.cfg.wa;ST.cfg.ig=$('#ci',d).value.trim()||ST.cfg.ig;applyCfg();render();dirty();d.remove()}};
+  $('#a5',bar).onclick=async()=>{try{await fetch('/api/logout',{method:'POST',headers:{'X-CSRF':CSRF}})}catch(e){}dirt=false;location.reload()};
+  a3.onclick=async()=>{a3.disabled=true;say('Publicando…');try{const r=await fetch('/api/save',{method:'POST',headers:{'X-CSRF':CSRF,'Content-Type':'application/json'},body:JSON.stringify(ST)}),j=await r.json();if(!r.ok)throw new Error(j.error||'error');dirt=false;say('Publicado ✓ Ya lo ven todos los visitantes')}catch(x){a3.disabled=false;say('No se pudo publicar: '+x.message)}};
+  addEventListener('beforeunload',e=>{if(dirt){e.preventDefault();e.returnValue=''}});
+}
+(async()=>{try{const m=await(await fetch('/api/me',{cache:'no-store'})).json();if(m.admin){CSRF=m.csrf;initAdmin()}}catch(e){}chk()})();
+function openLogin(){if(CAN||$('.dlg'))return;const d=dlg(`<h3>Acceso administradora</h3><label>Usuario<input id="lu" autocomplete="username"></label><label>Clave<input id="lp" type="password" autocomplete="current-password"></label><p id="lm" style="color:#ffb4a4"></p><div class="dact"><button id="lx">Cancelar</button><button id="ll" class="pri">Entrar</button></div>`);
+  const go=async()=>{const m=$('#lm',d);m.textContent='';try{const r=await fetch('/api/login',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({u:$('#lu',d).value,p:$('#lp',d).value})}),j=await r.json();if(!r.ok){m.textContent=j.error||'Error';return}CSRF=j.csrf;d.remove();history.replaceState(null,'',location.pathname+location.search);initAdmin()}catch(x){m.textContent='No se pudo conectar con el servidor'}};
+  $('#lx',d).onclick=()=>d.remove();$('#ll',d).onclick=go;$('#lp',d).addEventListener('keydown',k=>{if(k.key=='Enter')go()});$('#lu',d).focus()}
+function chk(){if(location.hash==='#admin')openLogin()}
+addEventListener('hashchange',chk);
+</script>
+</body></html>
